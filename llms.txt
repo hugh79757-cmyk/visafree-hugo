@@ -1,0 +1,16 @@
+# Visa-Free Travel Guide SEO/GEO information
+# Site: https://visafree.techpawz.com/
+
+## Site topic
+Find visa-free destinations, entry rules, and travel tips. Your English-language guide to hassle-free international travel.
+
+## Main paths
+- / : Home
+- /posts/ : All posts
+- /categories/ : Browse by category
+- /tags/ : Browse by tag
+- /sitemap.xml : All post URLs and modification dates
+
+## SEO/GEO metadata
+- Home: WebSite + Organization JSON-LD, meta description, og:image fallback
+- Posts: Article + BreadcrumbList JSON-LD, meta description, og:image fallback
